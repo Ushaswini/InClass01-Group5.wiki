@@ -3,12 +3,12 @@
 
 
 **Group-5**
-* Nitin
-* Sunand
-* Ushaswini
+ Nitin
+ Sunand
+ Ushaswini
 
-* Microsoft - ASP.NET Identity Framework is used to manage user logins and details.
-* Web API and Database are hosted in Microsoft Azure.
+ Microsoft - ASP.NET Identity Framework is used to manage user logins and details.
+ Web API and Database are hosted in Microsoft Azure.
 
 Link for demo of API using ASP.NET web application - (apidevelopment-inclass01.azurewebsites.net)
  
@@ -29,7 +29,7 @@ Link for demo of API using ASP.NET web application - (apidevelopment-inclass01.a
 * API creates an ApplicationUser(which is customized version of identity user) and which is then saved to Database - Entity framework is used here
 
 ### UserInfo
-Route: api/Account/UserInfo
+* Route: api/Account/UserInfo
 * User needs to have a valid token for requesting this api. Otherwise Unauthorized exception is thrown.
 * Token must be included in headers - Authorization of request.
 
