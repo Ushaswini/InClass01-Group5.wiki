@@ -10,7 +10,7 @@
  Microsoft - ASP.NET Identity Framework is used to manage user logins and details.
  Web API and Database are hosted in Microsoft Azure.
 
-Link for demo of API using ASP.NET web application - (apidevelopment-inclass01.azurewebsites.net)
+> Link for demo of API using ASP.NET web application - (apidevelopment-inclass01.azurewebsites.net)
  
 
 ## **Tables used:**
@@ -18,7 +18,7 @@ Link for demo of API using ASP.NET web application - (apidevelopment-inclass01.a
 * AspNetUsers - Default table to store login information 
 * UserDetails - Table to store personalized user info like- Name, Age, Weight and Address
 
-**## API Design**
+## API Design
 ### Login
 * Route : /Token
 * When user tries to login, if it's a successful attempt, sends a token with key "access-token" in response.
@@ -47,5 +47,15 @@ Link for demo of API using ASP.NET web application - (apidevelopment-inclass01.a
 * User must provide current password, new password and confirm new password to change password. Api identifies the user and changes password. Returns Http Ok if successful or sends Error result.
 
 
+Assuming user would provide valid data for fields and not providing any data restrictions.
 
+### Test Data
+* User Name : itcs6010@gmail.com
+* Password : Advmad@6010
+* Name : ITCS-6010
+* Age : 1
+* Weight : 1
+* Address : UNC Charlotte
+
+> You can refer  demo video in this repository to understand the features of this API
 
