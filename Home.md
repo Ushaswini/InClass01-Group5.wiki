@@ -3,14 +3,14 @@
 
 
 **Group-5**
-*Nitin
-*Sunand
-*Ushaswini
+---Nitin
+---Sunand
+---Ushaswini
 
-*Microsoft - ASP.NET Identity Framework is used to manage user logins and details.
-*Web API and Database are hosted in Microsoft Azure.
+---Microsoft - ASP.NET Identity Framework is used to manage user logins and details.
+---Web API and Database are hosted in Microsoft Azure.
 
-*[Link to web app for demo using web api](apidevelopment-inclass01.azurewebsites.net)
+Link for demo of API using ASP.NET web application - (apidevelopment-inclass01.azurewebsites.net)
  
 
 ## **Tables used:**
